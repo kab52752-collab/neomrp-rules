@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قوانين NEOM RP</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Tahoma', sans-serif;
+      background: #0d0d0d;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      background: #1a1a1a;
+      width: 100%;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 2px solid #00ff99;
+    }
+    header img {
+      max-height: 120px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px;
+    }
+    nav button {
+      background: #00ff99;
+      color: #000;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav button:hover {
+      background: #00cc7a;
+    }
+    section {
+      max-width: 800px;
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #00ff99;
+      display: none;
+      white-space: pre-wrap;
+    }
+    section.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.imgur.com/VG8r4X2.png" alt="شعار NEOM RP">
+    <h1>قوانين NEOM RP</h1>
+  </header>
+
+  <nav>
+    <button onclick="showSection('general')">القوانين العامة</button>
+    <button onclick="showSection('roleplay')">قوانين اللعب</button>
+    <button onclick="showSection('life')">تقدير الحياة</button>
+    <button onclick="showSection('vehicles')">قيادة المركبات</button>
+    <button onclick="showSection('crime')">قوانين الإجرام</button>
+    <button onclick="showSection('extra')">الشكاوي والتعويض</button>
+  </nav>
+
+  <section id="general" class="active">
+    <h2>القوانين العامة</h2>
+    <p>يجب أن يكون عمرك ١٦ عام أو أكبر ... [هنا ضع كامل نص القوانين العامة]</p>
+  </section>
+
+  <section id="roleplay">
+    <h2>قوانين اللعب</h2>
+    <p>تقمص الشخصية هو أساس المجتمع ... [ضع نص قوانين اللعب هنا]</p>
+  </section>
+
+  <section id="life">
+    <h2>تقدير الحياة</h2>
+    <p>يجب عليك تقدير حياتك ومعنى ذلك أن تخاف على حياتك ...</p>
+  </section>
+
+  <section id="vehicles">
+    <h2>قيادة المركبات</h2>
+    <p>يمنع صعود الجبال إلا بمركبات دفع رباعي ...</p>
+  </section>
+
+  <section id="crime">
+    <h2>قوانين الإجرام</h2>
+    <p>يجب التقيد بعدد الشرطة المتواجدين قبل ارتكاب أي جريمة ...</p>
+  </section>
+
+  <section id="extra">
+    <h2>الشكاوي والتعويض</h2>
+    <p>لا تُقبل أي شكوى إلا بوجود مقطع كامل يوضح المشكلة ...</p>
+  </section>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
